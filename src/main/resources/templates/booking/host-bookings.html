@@ -512,6 +512,7 @@
 
                 case 'COMPLETED':
                     actions.push(`<button class="btn-action btn-secondary" onclick="viewPayout(${booking.id})">Thanh toán</button>`);
+                    actions.push(`<button class="btn-action btn-primary" onclick="writeReview(${booking.id})">Đánh giá</button>`);
                     break;
 
                 default:
@@ -628,6 +629,10 @@
         function viewPayout(bookingId) {
             // TODO: Show payout details modal
             alert('Tính năng xem chi tiết thanh toán sẽ được thêm sau');
+        }
+
+        function writeReview(bookingId) {
+            window.location.href = `/bookings/${bookingId}/reviews`;
         }
 
         function calculateTotal(booking) {
